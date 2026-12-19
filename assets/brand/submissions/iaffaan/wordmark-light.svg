@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="64" viewBox="0 0 284 64" role="img" >
+  <title>Stupefy</title>
+  <path fill="#5235DB" d="M60 4H21C11.6 4 4 11.6 4 21V23C4 32.4 11.6 40 21 40H34L20 26C18 24 18 20 23 20H44Z"/>
+  <path fill="#007461" transform="rotate(180 32 32)" d="M60 4H21C11.6 4 4 11.6 4 21V23C4 32.4 11.6 40 21 40H34L20 26C18 24 18 20 23 20H44Z"/>
+  <g fill="none" stroke="#15132E" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round">
+    <path id="letter-S" d="M106 18C102 12 85 12 84 21C83 32 108 26 108 38C108 49 89 51 82 43"/>
+    <path id="letter-t" d="M123 15V39Q123 49 131 46M117 24H130"/>
+    <path id="letter-u" d="M141 24V37C141 51 160 50 160 37V24M160 37V46"/>
+    <path id="letter-p" d="M172 24V57M172 35C172 19 194 19 194 35C194 51 172 51 172 35Z"/>
+    <path id="letter-e" d="M222 44C214 51 202 46 202 35C202 20 223 19 223 35H203"/>
+    <path id="letter-f" d="M238 46V21Q238 10 249 13M233 24H247"/>
+    <path id="letter-y" d="M257 24L267 46M278 24L266 50Q263 58 256 56"/>
+  </g>
+</svg>

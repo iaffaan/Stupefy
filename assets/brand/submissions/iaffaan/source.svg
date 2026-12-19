@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <title>Stupefy — social artwork</title>
+<g inkscape:groupmode="layer" inkscape:label="Paper" id="Paper" transform="translate(0 0)">
+<rect width="1280" height="640" fill="#15132E"/>
+<g fill="none" stroke="#AC9AFF" stroke-opacity=".24" stroke-width="2">
+<path d="M866 0l-112 112H0M414 640l112-112H1280"/>
+<path d="M902 0l-112 112H0M378 640l112-112H1280"/>
+<path d="M938 0l-112 112H0M342 640l112-112H1280"/>
+<path d="M974 0l-112 112H0M306 640l112-112H1280"/>
+<path d="M1010 0l-112 112H0M270 640l112-112H1280"/>
+<path d="M1046 0l-112 112H0M234 640l112-112H1280"/>
+<path d="M1082 0l-112 112H0M198 640l112-112H1280"/>
+<path d="M1118 0l-112 112H0M162 640l112-112H1280"/>
+<path d="M1154 0l-112 112H0M126 640l112-112H1280"/>
+</g>
+<path fill="none" stroke="#AC9AFF" stroke-width="5" d="M0 112H754L866 0"/>
+<path fill="none" stroke="#48E4BB" stroke-width="5" d="M414 640L526 528H1280"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Fold" id="Fold" transform="translate(163 169) scale(3.35)">
+  <path fill="#AC9AFF" d="M60 4H21C11.6 4 4 11.6 4 21V23C4 32.4 11.6 40 21 40H34L20 26C18 24 18 20 23 20H44Z"/>
+  <path fill="#48E4BB" transform="rotate(180 32 32)" d="M60 4H21C11.6 4 4 11.6 4 21V23C4 32.4 11.6 40 21 40H34L20 26C18 24 18 20 23 20H44Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Lettering" id="Lettering" transform="translate(163 169) scale(3.35)">
+  <g fill="none" stroke="#FAFAFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round">
+    <path id="letter-S" d="M106 18C102 12 85 12 84 21C83 32 108 26 108 38C108 49 89 51 82 43"/>
+    <path id="letter-t" d="M123 15V39Q123 49 131 46M117 24H130"/>
+    <path id="letter-u" d="M141 24V37C141 51 160 50 160 37V24M160 37V46"/>
+    <path id="letter-p" d="M172 24V57M172 35C172 19 194 19 194 35C194 51 172 51 172 35Z"/>
+    <path id="letter-e" d="M222 44C214 51 202 46 202 35C202 20 223 19 223 35H203"/>
+    <path id="letter-f" d="M238 46V21Q238 10 249 13M233 24H247"/>
+    <path id="letter-y" d="M257 24L267 46M278 24L266 50Q263 58 256 56"/>
+  </g>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Tagline" id="Tagline" transform="translate(0 0)">
+<text x="640" y="441" text-anchor="middle" font-family="Inter" font-weight="500" font-size="40" fill="#FAFAFF">Write in Markdown. <tspan fill="#48E4BB">Publish beautifully.</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" >
+  <title>Stupefy</title>
+  <path fill="#5235DB" d="M60 4H21C11.6 4 4 11.6 4 21V23C4 32.4 11.6 40 21 40H34L20 26C18 24 18 20 23 20H44Z"/>
+  <path fill="#007461" transform="rotate(180 32 32)" d="M60 4H21C11.6 4 4 11.6 4 21V23C4 32.4 11.6 40 21 40H34L20 26C18 24 18 20 23 20H44Z"/>
+</svg>
